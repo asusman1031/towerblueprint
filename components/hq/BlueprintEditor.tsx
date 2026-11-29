@@ -482,7 +482,7 @@ export default function BlueprintEditor({
             </div>
             <div>
               <span className="label">How hard?</span>
-              <div className="grid grid-cols-2 gap-2 sm:grid-cols-4">
+              <div className="grid grid-cols-2 gap-2 sm:grid-cols-5">
                 {DIFFICULTIES.map((l, i) => (
                   <button
                     key={l}

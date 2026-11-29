@@ -2323,6 +2323,80 @@ export const SEED_BLUEPRINTS: Blueprint[] = [
     preview_url: null,
     sort_order: 34,
   },
+  {
+    id: "seed-broadway-arrow-trail",
+    slug: "broadway-arrow-trail",
+    number: 35,
+    name: "Broadway Arrow Trail",
+    tagline: "A giant trail of arrows on the floor, from START all the way to FINISH!",
+    description:
+      "Sawyer's Broadway Arrow Trail! It's not a tower, it's a whole trail. It starts with the word START, then rows of little arrows lead the way, followed by four taller arrows and one super long line of 40 blocks. At the very end you reach FINISH and the number 3. Sawyer laid his trail out through the house, so it takes a LOT of floor space!",
+    inspired_by: "",
+    fun_fact:
+      "Arrows on the ground are used to show people which way to go. Big buildings and parks often paint arrows on the floor to lead visitors to the exit!",
+    sections: [{ w: 1, d: 1, count: 1 }],
+    structure: null,
+    tiles: null,
+    bricks: null,
+    boxes: null,
+    dice: null,
+    paper: null,
+    cubes: {
+      need: "368 magnetic cube blocks (any pictures or colors)",
+      photos: ["/photos/broadway-arrow-trail-line.jpg"],
+      steps: [
+        {
+          label: "START",
+          note: "Lay the word START flat on the floor, in 3-block-wide letters with 1 block between them. This is where the trail begins.",
+          boxes: [{ x: -30, y: -27, z: 0, w: 1, d: 1, h: 1 }, { x: -30, y: -30, z: 0, w: 3, d: 1, h: 1 }, { x: -30, y: -28, z: 0, w: 3, d: 1, h: 1 }, { x: -30, y: -26, z: 0, w: 3, d: 1, h: 1 }, { x: -28, y: -29, z: 0, w: 1, d: 1, h: 1 }, { x: -26, y: -26, z: 0, w: 3, d: 1, h: 1 }, { x: -25, y: -30, z: 0, w: 1, d: 4, h: 1 }, { x: -22, y: -30, z: 0, w: 1, d: 2, h: 1 }, { x: -22, y: -27, z: 0, w: 1, d: 1, h: 1 }, { x: -22, y: -28, z: 0, w: 3, d: 1, h: 1 }, { x: -22, y: -26, z: 0, w: 3, d: 1, h: 1 }, { x: -20, y: -30, z: 0, w: 1, d: 2, h: 1 }, { x: -20, y: -27, z: 0, w: 1, d: 1, h: 1 }, { x: -18, y: -30, z: 0, w: 1, d: 2, h: 1 }, { x: -18, y: -27, z: 0, w: 1, d: 1, h: 1 }, { x: -18, y: -28, z: 0, w: 2, d: 1, h: 1 }, { x: -18, y: -26, z: 0, w: 2, d: 1, h: 1 }, { x: -16, y: -30, z: 0, w: 1, d: 2, h: 1 }, { x: -16, y: -27, z: 0, w: 1, d: 1, h: 1 }, { x: -14, y: -26, z: 0, w: 3, d: 1, h: 1 }, { x: -13, y: -30, z: 0, w: 1, d: 4, h: 1 }],
+        },
+        {
+          label: "The First Arrows",
+          note: "Now lay 10 little arrows in a row, all pointing the same way. Each arrow is a line of 5 blocks, with a block on each side of the last one and 1 more block at the very tip. Leave 1 empty block between arrows.",
+          boxes: [{ x: -28, y: -23, z: 0, w: 1, d: 5, h: 1 }, { x: -29, y: -19, z: 0, w: 3, d: 1, h: 1 }, { x: -28, y: -18, z: 0, w: 1, d: 1, h: 1 }, { x: -24, y: -23, z: 0, w: 1, d: 5, h: 1 }, { x: -25, y: -19, z: 0, w: 3, d: 1, h: 1 }, { x: -24, y: -18, z: 0, w: 1, d: 1, h: 1 }, { x: -20, y: -23, z: 0, w: 1, d: 5, h: 1 }, { x: -21, y: -19, z: 0, w: 3, d: 1, h: 1 }, { x: -20, y: -18, z: 0, w: 1, d: 1, h: 1 }, { x: -16, y: -23, z: 0, w: 1, d: 5, h: 1 }, { x: -17, y: -19, z: 0, w: 3, d: 1, h: 1 }, { x: -16, y: -18, z: 0, w: 1, d: 1, h: 1 }, { x: -12, y: -23, z: 0, w: 1, d: 5, h: 1 }, { x: -13, y: -19, z: 0, w: 3, d: 1, h: 1 }, { x: -12, y: -18, z: 0, w: 1, d: 1, h: 1 }, { x: -8, y: -23, z: 0, w: 1, d: 5, h: 1 }, { x: -9, y: -19, z: 0, w: 3, d: 1, h: 1 }, { x: -8, y: -18, z: 0, w: 1, d: 1, h: 1 }, { x: -4, y: -23, z: 0, w: 1, d: 5, h: 1 }, { x: -5, y: -19, z: 0, w: 3, d: 1, h: 1 }, { x: -4, y: -18, z: 0, w: 1, d: 1, h: 1 }, { x: 0, y: -23, z: 0, w: 1, d: 5, h: 1 }, { x: -1, y: -19, z: 0, w: 3, d: 1, h: 1 }, { x: 0, y: -18, z: 0, w: 1, d: 1, h: 1 }, { x: 4, y: -23, z: 0, w: 1, d: 5, h: 1 }, { x: 3, y: -19, z: 0, w: 3, d: 1, h: 1 }, { x: 4, y: -18, z: 0, w: 1, d: 1, h: 1 }, { x: 8, y: -23, z: 0, w: 1, d: 5, h: 1 }, { x: 7, y: -19, z: 0, w: 3, d: 1, h: 1 }, { x: 8, y: -18, z: 0, w: 1, d: 1, h: 1 }],
+        },
+        {
+          label: "The Next Arrows",
+          note: "Make a second row of 10 little arrows, just like the first row.",
+          boxes: [{ x: -28, y: -15, z: 0, w: 1, d: 5, h: 1 }, { x: -29, y: -11, z: 0, w: 3, d: 1, h: 1 }, { x: -28, y: -10, z: 0, w: 1, d: 1, h: 1 }, { x: -24, y: -15, z: 0, w: 1, d: 5, h: 1 }, { x: -25, y: -11, z: 0, w: 3, d: 1, h: 1 }, { x: -24, y: -10, z: 0, w: 1, d: 1, h: 1 }, { x: -20, y: -15, z: 0, w: 1, d: 5, h: 1 }, { x: -21, y: -11, z: 0, w: 3, d: 1, h: 1 }, { x: -20, y: -10, z: 0, w: 1, d: 1, h: 1 }, { x: -16, y: -15, z: 0, w: 1, d: 5, h: 1 }, { x: -17, y: -11, z: 0, w: 3, d: 1, h: 1 }, { x: -16, y: -10, z: 0, w: 1, d: 1, h: 1 }, { x: -12, y: -15, z: 0, w: 1, d: 5, h: 1 }, { x: -13, y: -11, z: 0, w: 3, d: 1, h: 1 }, { x: -12, y: -10, z: 0, w: 1, d: 1, h: 1 }, { x: -8, y: -15, z: 0, w: 1, d: 5, h: 1 }, { x: -9, y: -11, z: 0, w: 3, d: 1, h: 1 }, { x: -8, y: -10, z: 0, w: 1, d: 1, h: 1 }, { x: -4, y: -15, z: 0, w: 1, d: 5, h: 1 }, { x: -5, y: -11, z: 0, w: 3, d: 1, h: 1 }, { x: -4, y: -10, z: 0, w: 1, d: 1, h: 1 }, { x: 0, y: -15, z: 0, w: 1, d: 5, h: 1 }, { x: -1, y: -11, z: 0, w: 3, d: 1, h: 1 }, { x: 0, y: -10, z: 0, w: 1, d: 1, h: 1 }, { x: 4, y: -15, z: 0, w: 1, d: 5, h: 1 }, { x: 3, y: -11, z: 0, w: 3, d: 1, h: 1 }, { x: 4, y: -10, z: 0, w: 1, d: 1, h: 1 }, { x: 8, y: -15, z: 0, w: 1, d: 5, h: 1 }, { x: 7, y: -11, z: 0, w: 3, d: 1, h: 1 }, { x: 8, y: -10, z: 0, w: 1, d: 1, h: 1 }],
+        },
+        {
+          label: "The Tall Arrows",
+          note: "Four bigger arrows now! Each one is a line of 9 blocks, with a block on each side of the last one and 1 block at the tip.",
+          boxes: [{ x: -28, y: -7, z: 0, w: 1, d: 9, h: 1 }, { x: -29, y: 1, z: 0, w: 3, d: 1, h: 1 }, { x: -28, y: 2, z: 0, w: 1, d: 1, h: 1 }, { x: -24, y: -7, z: 0, w: 1, d: 9, h: 1 }, { x: -25, y: 1, z: 0, w: 3, d: 1, h: 1 }, { x: -24, y: 2, z: 0, w: 1, d: 1, h: 1 }, { x: -20, y: -7, z: 0, w: 1, d: 9, h: 1 }, { x: -21, y: 1, z: 0, w: 3, d: 1, h: 1 }, { x: -20, y: 2, z: 0, w: 1, d: 1, h: 1 }, { x: -16, y: -7, z: 0, w: 1, d: 9, h: 1 }, { x: -17, y: 1, z: 0, w: 3, d: 1, h: 1 }, { x: -16, y: 2, z: 0, w: 1, d: 1, h: 1 }],
+        },
+        {
+          label: "The Long Line",
+          note: "Now the longest part: lay a super long line of 40 blocks on the floor. Put a block on each side of the last block, and 1 more block at the tip, to make an arrow.",
+          boxes: [{ x: -30, y: 5, z: 0, w: 30, d: 1, h: 1 }, { x: 0, y: 5, z: 0, w: 10, d: 1, h: 1 }, { x: 9, y: 4, z: 0, w: 1, d: 3, h: 1 }, { x: 10, y: 5, z: 0, w: 1, d: 1, h: 1 }],
+        },
+        {
+          label: "The Number 3",
+          note: "Past the end of the long arrow, build the number 3 on the floor, standing 5 blocks tall.",
+          boxes: [{ x: 16, y: 3, z: 0, w: 3, d: 1, h: 1 }, { x: 16, y: 7, z: 0, w: 3, d: 1, h: 1 }, { x: 17, y: 5, z: 0, w: 2, d: 1, h: 1 }, { x: 18, y: 4, z: 0, w: 1, d: 1, h: 1 }, { x: 18, y: 6, z: 0, w: 1, d: 1, h: 1 }],
+        },
+        {
+          label: "FINISH, Part 1",
+          note: "Above the long line, start spelling FINISH: F, I and N.",
+          boxes: [{ x: -30, y: 10, z: 0, w: 1, d: 2, h: 1 }, { x: -30, y: 13, z: 0, w: 1, d: 1, h: 1 }, { x: -30, y: 12, z: 0, w: 2, d: 1, h: 1 }, { x: -30, y: 14, z: 0, w: 3, d: 1, h: 1 }, { x: -26, y: 10, z: 0, w: 3, d: 1, h: 1 }, { x: -26, y: 14, z: 0, w: 3, d: 1, h: 1 }, { x: -25, y: 11, z: 0, w: 1, d: 3, h: 1 }, { x: -22, y: 10, z: 0, w: 1, d: 2, h: 1 }, { x: -22, y: 14, z: 0, w: 1, d: 1, h: 1 }, { x: -22, y: 12, z: 0, w: 3, d: 2, h: 1 }, { x: -20, y: 10, z: 0, w: 1, d: 2, h: 1 }, { x: -20, y: 14, z: 0, w: 1, d: 1, h: 1 }],
+        },
+        {
+          label: "FINISH, Part 2",
+          note: "Finish the word: I, S and H. You made it to the end of the trail!",
+          boxes: [{ x: -18, y: 10, z: 0, w: 3, d: 1, h: 1 }, { x: -18, y: 14, z: 0, w: 3, d: 1, h: 1 }, { x: -17, y: 11, z: 0, w: 1, d: 3, h: 1 }, { x: -14, y: 13, z: 0, w: 1, d: 1, h: 1 }, { x: -14, y: 10, z: 0, w: 3, d: 1, h: 1 }, { x: -14, y: 12, z: 0, w: 3, d: 1, h: 1 }, { x: -14, y: 14, z: 0, w: 3, d: 1, h: 1 }, { x: -12, y: 11, z: 0, w: 1, d: 1, h: 1 }, { x: -10, y: 10, z: 0, w: 1, d: 2, h: 1 }, { x: -10, y: 13, z: 0, w: 1, d: 2, h: 1 }, { x: -10, y: 12, z: 0, w: 3, d: 1, h: 1 }, { x: -8, y: 10, z: 0, w: 1, d: 2, h: 1 }, { x: -8, y: 13, z: 0, w: 1, d: 2, h: 1 }],
+        },
+      ],
+    },
+    difficulty: 5,
+    price_cents: 500,
+    checkout_url: null,
+    status: "live",
+    photo_url: "/photos/broadway-arrow-trail.jpg",
+    designer: "",
+    original_pages: 0,
+    preview_url: null,
+    sort_order: 35,
+  },
 ];
 
 // Old web addresses of renamed blueprints, so links people already have keep working.

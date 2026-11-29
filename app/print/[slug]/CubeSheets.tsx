@@ -330,7 +330,9 @@ export default function CubeSheets({
             {hangs ? (
               <li>Orange squares hang out past the layer underneath: hold them until the magnets click.</li>
             ) : null}
-            {bp.difficulty >= 4 ? (
+            {bp.difficulty >= 5 ? (
+              <li>Extreme Ultra Expert build! It's the hardest level there is. Take lots of breaks, and ask a grown-up to help count.</li>
+            ) : bp.difficulty >= 4 ? (
               <li>Ultra Expert build! Take breaks between steps, and ask a grown-up to help count.</li>
             ) : null}
             <li>Any block pictures work. Mix them up, like Sawyer did!</li>

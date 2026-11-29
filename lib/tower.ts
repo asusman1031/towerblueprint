@@ -103,7 +103,7 @@ export function buildCubes(sections: Section[]): (Cube & { section: number })[] 
   return cubes;
 }
 
-export const DIFFICULTIES = ["Easy", "Medium", "Expert", "Ultra Expert"];
+export const DIFFICULTIES = ["Easy", "Medium", "Expert", "Ultra Expert", "Extreme Ultra Expert"];
 export const MAX_DIFFICULTY = DIFFICULTIES.length;
 
 export function difficultyLabel(n: number) {

@@ -85,7 +85,7 @@ export default function BlueprintCard({ bp }: { bp: Blueprint }) {
           </div>
           <div className="rounded-xl bg-ice p-2">
             <dt className="text-[0.65rem] font-extrabold tracking-wider text-ink uppercase">Level</dt>
-            <dd className={`font-display text-navy ${bp.difficulty > 3 ? "text-base leading-tight" : "text-xl"}`}>
+            <dd className={`font-display text-navy ${bp.difficulty > 4 ? "text-sm leading-tight" : bp.difficulty > 3 ? "text-base leading-tight" : "text-xl"}`}>
               {difficultyLabel(bp.difficulty)}
             </dd>
           </div>
