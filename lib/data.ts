@@ -2328,9 +2328,9 @@ export const SEED_BLUEPRINTS: Blueprint[] = [
     slug: "broadway-arrow-trail",
     number: 35,
     name: "Broadway Arrow Trail",
-    tagline: "A giant trail of arrows that loops around the room, from START all the way to FINISH!",
+    tagline: "A giant trail of arrows that loops around the room, from start all the way to finish!",
     description:
-      "Sawyer's Broadway Arrow Trail! It's not a tower, it's a whole trail that loops around the room. It starts with the word START, then little arrows lead up the left side and across the top. A super long line of 40 blocks runs down the right side, and four big arrows bring you back along the bottom to the number 3 and FINISH, right near where you began. It takes a LOT of floor space!",
+      "Sawyer's Broadway Arrow Trail! It's not a tower, it's a whole trail that loops around the room. It starts with the word start, then little arrows lead up the left side and across the top. A super long line of 40 blocks runs down the right side, and four big arrows bring you back along the bottom to the number 3 and finish, right near where you began. It takes a LOT of floor space!",
     inspired_by: "",
     fun_fact:
       "Arrows on the ground are used to show people which way to go. Big buildings and parks often paint arrows on the floor to lead visitors to the exit!",
@@ -2346,8 +2346,8 @@ export const SEED_BLUEPRINTS: Blueprint[] = [
       photos: ["/photos/broadway-arrow-trail-line.jpg"],
       steps: [
         {
-          label: "START",
-          note: "Lay the word START flat on the floor in the bottom left corner, in 3-block-wide letters with 1 block between them. This is where the trail begins.",
+          label: "Start",
+          note: "Lay the word start flat on the floor in the bottom left corner, in 3-block-wide letters with 1 block between them. This is where the trail begins.",
           boxes: [{ x: -30, y: -27, z: 0, w: 1, d: 1, h: 1 }, { x: -30, y: -30, z: 0, w: 3, d: 1, h: 1 }, { x: -30, y: -28, z: 0, w: 3, d: 1, h: 1 }, { x: -30, y: -26, z: 0, w: 3, d: 1, h: 1 }, { x: -28, y: -29, z: 0, w: 1, d: 1, h: 1 }, { x: -26, y: -26, z: 0, w: 3, d: 1, h: 1 }, { x: -25, y: -30, z: 0, w: 1, d: 4, h: 1 }, { x: -22, y: -30, z: 0, w: 1, d: 2, h: 1 }, { x: -22, y: -27, z: 0, w: 1, d: 1, h: 1 }, { x: -22, y: -28, z: 0, w: 3, d: 1, h: 1 }, { x: -22, y: -26, z: 0, w: 3, d: 1, h: 1 }, { x: -20, y: -30, z: 0, w: 1, d: 2, h: 1 }, { x: -20, y: -27, z: 0, w: 1, d: 1, h: 1 }, { x: -18, y: -30, z: 0, w: 1, d: 2, h: 1 }, { x: -18, y: -27, z: 0, w: 1, d: 1, h: 1 }, { x: -18, y: -28, z: 0, w: 2, d: 1, h: 1 }, { x: -18, y: -26, z: 0, w: 2, d: 1, h: 1 }, { x: -16, y: -30, z: 0, w: 1, d: 2, h: 1 }, { x: -16, y: -27, z: 0, w: 1, d: 1, h: 1 }, { x: -14, y: -26, z: 0, w: 3, d: 1, h: 1 }, { x: -13, y: -30, z: 0, w: 1, d: 4, h: 1 }],
         },
         {
@@ -2376,12 +2376,12 @@ export const SEED_BLUEPRINTS: Blueprint[] = [
           boxes: [{ x: -12, y: -19, z: 0, w: 3, d: 1, h: 1 }, { x: -12, y: -15, z: 0, w: 3, d: 1, h: 1 }, { x: -11, y: -17, z: 0, w: 2, d: 1, h: 1 }, { x: -10, y: -18, z: 0, w: 1, d: 1, h: 1 }, { x: -10, y: -16, z: 0, w: 1, d: 1, h: 1 }],
         },
         {
-          label: "FINISH, Part 1",
-          note: "Right above the 3, start spelling FINISH: F, I and N.",
+          label: "Finish, part 1",
+          note: "Right above the 3, start spelling finish: F, I and N.",
           boxes: [{ x: -22, y: -10, z: 0, w: 1, d: 2, h: 1 }, { x: -22, y: -7, z: 0, w: 1, d: 1, h: 1 }, { x: -22, y: -8, z: 0, w: 2, d: 1, h: 1 }, { x: -22, y: -6, z: 0, w: 3, d: 1, h: 1 }, { x: -18, y: -10, z: 0, w: 3, d: 1, h: 1 }, { x: -18, y: -6, z: 0, w: 3, d: 1, h: 1 }, { x: -17, y: -9, z: 0, w: 1, d: 3, h: 1 }, { x: -14, y: -10, z: 0, w: 1, d: 2, h: 1 }, { x: -14, y: -6, z: 0, w: 1, d: 1, h: 1 }, { x: -14, y: -8, z: 0, w: 3, d: 2, h: 1 }, { x: -12, y: -10, z: 0, w: 1, d: 2, h: 1 }, { x: -12, y: -6, z: 0, w: 1, d: 1, h: 1 }],
         },
         {
-          label: "FINISH, Part 2",
+          label: "Finish, part 2",
           note: "Finish the word: I, S and H. You made it all the way around the loop!",
           boxes: [{ x: -10, y: -10, z: 0, w: 3, d: 1, h: 1 }, { x: -10, y: -6, z: 0, w: 3, d: 1, h: 1 }, { x: -9, y: -9, z: 0, w: 1, d: 3, h: 1 }, { x: -6, y: -7, z: 0, w: 1, d: 1, h: 1 }, { x: -6, y: -10, z: 0, w: 3, d: 1, h: 1 }, { x: -6, y: -8, z: 0, w: 3, d: 1, h: 1 }, { x: -6, y: -6, z: 0, w: 3, d: 1, h: 1 }, { x: -4, y: -9, z: 0, w: 1, d: 1, h: 1 }, { x: -2, y: -10, z: 0, w: 1, d: 2, h: 1 }, { x: -2, y: -7, z: 0, w: 1, d: 2, h: 1 }, { x: -2, y: -8, z: 0, w: 3, d: 1, h: 1 }, { x: 0, y: -10, z: 0, w: 1, d: 2, h: 1 }, { x: 0, y: -7, z: 0, w: 1, d: 2, h: 1 }],
         },
