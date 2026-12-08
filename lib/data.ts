@@ -2446,6 +2446,54 @@ export const SEED_BLUEPRINTS: Blueprint[] = [
     preview_url: null,
     sort_order: 36,
   },
+  {
+    id: "seed-tv-tower",
+    slug: "tv-tower",
+    number: 37,
+    name: "TV Tower",
+    tagline: "A big TV screen with a tall antenna sticking up from the top!",
+    description:
+      "Sawyer's TV Tower! It's a big, wide TV made of lots of colorful pictures, with a tall antenna tower rising from the top and a skinny tip at the very end. Look closely at the screen and you'll spot all sorts of different block pictures.",
+    inspired_by: "",
+    fun_fact:
+      "Before cable and the internet, TVs got their shows through a tall antenna on the roof. Some TV towers in the world are taller than 600 meters!",
+    sections: [{ w: 1, d: 1, count: 1 }],
+    structure: null,
+    tiles: null,
+    bricks: null,
+    boxes: null,
+    dice: null,
+    paper: null,
+    cubes: {
+      need: "189 magnetic cube blocks (any pictures or colors)",
+      steps: [
+        {
+          label: "The TV",
+          note: "Build the TV: a wide, solid wall 11 blocks wide, 2 deep and 7 tall. Sawyer made the screen area out of lots of different pictures.",
+          boxes: [{ x: 0, y: 0, z: 0, w: 11, d: 2, h: 7 }],
+        },
+        {
+          label: "The Antenna Tower",
+          note: "On top of the TV, a little to the left of the middle, build a tower 2 blocks wide, 2 deep and 8 tall.",
+          boxes: [{ x: 4, y: 0, z: 7, w: 2, d: 2, h: 8 }],
+        },
+        {
+          label: "The Antenna Tip",
+          note: "Finish with a skinny stem of 3 blocks standing on top of the tower. That's the antenna!",
+          boxes: [{ x: 4, y: 0, z: 15, w: 1, d: 1, h: 3 }],
+        },
+      ],
+    },
+    difficulty: 2,
+    price_cents: 500,
+    checkout_url: null,
+    status: "live",
+    photo_url: "/photos/tv-tower.webp",
+    designer: "",
+    original_pages: 0,
+    preview_url: null,
+    sort_order: 37,
+  },
 ];
 
 // Old web addresses of renamed blueprints, so links people already have keep working.
