@@ -21,3 +21,9 @@ export function drawingUrl(bp: Designed, opts: { animate?: boolean; step?: numbe
   q.set("v", fingerprint(bp));
   return `/api/drawing/${bp.slug}?${q}`;
 }
+
+// The same SVG address keeps its animation clock, so replaying one needs a fresh address.
+// The counter cycles, so the CDN only ever caches a handful of copies.
+export function replayUrl(src: string, run: number) {
+  return run === 0 ? src : `${src}&r=${run % 8}`;
+}

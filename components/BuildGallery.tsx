@@ -2,6 +2,7 @@
 
 import Link from "next/link";
 import { useEffect, useRef, useState } from "react";
+import { replayUrl } from "@/lib/drawing";
 
 export type GalleryItem = {
   slug: string;
@@ -66,7 +67,7 @@ export default function BuildGallery({ items }: { items: GalleryItem[] }) {
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img
             key={`${item.slug}-${run}`}
-            src={item.anim}
+            src={replayUrl(item.anim, run)}
             alt={`${item.name} building itself`}
             decoding="async"
             className="h-full w-full object-contain"
